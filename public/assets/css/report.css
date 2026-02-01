@@ -1,0 +1,76 @@
+.datatable3 {
+    border: 1px solid #0b1d3a;
+    border-collapse: collapse;
+}
+
+/* CELL */
+.datatable3 td {
+    border: 1px solid #0b1d3a;
+    padding: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #0b1d3a;
+}
+
+/* HEADER TABLE */
+.datatable3 th {
+    border: 1px solid #081a33;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b1d3a;   /* NAVY */
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+/* SUBTOTAL ROW */
+.subtotal {
+    border: 1px solid #081a33;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1e3a8a;  /* NAVY TERANG */
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+/* TEXT */
+h4 {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 2px;
+    color: #0b1d3a;
+}
+
+/* ALIGNMENT */
+.right {
+    text-align: right !important;
+}
+
+.center {
+    text-align: center !important;
+}
+
+/* STATUS COLORS (MASIH JELAS) */
+.green {
+    background-color: #16a34a !important;
+    color: #ffffff !important;
+}
+
+.blue {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+}
+
+.red {
+    background-color: #dc2626 !important;
+    color: #ffffff !important;
+}
+
+/* HEADER AREA */
+.header {
+    margin-top: 30px;
+}

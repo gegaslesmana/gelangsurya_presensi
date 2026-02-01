@@ -1,0 +1,43 @@
+/* SIDEBAR BACKGROUND */
+#layout-menu {
+    background: linear-gradient(180deg, #081a33 0%, #0b1d3a 100%) !important;
+}
+
+/* BRAND */
+#layout-menu .app-brand-logo {
+    background: linear-gradient(145deg, #1e3a8a, #2563eb) !important;
+}
+
+/* TEXT BRAND */
+#layout-menu .app-brand-text,
+#layout-menu .menu-text {
+    color: #ffffff !important;
+}
+
+/* USER CARD */
+#layout-menu .sidebar-user {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb) !important;
+    color: #ffffff;
+}
+
+/* MENU LINK */
+#layout-menu .menu-link {
+    color: #c7d6f2 !important;
+}
+
+/* ICON */
+#layout-menu .menu-icon {
+    color: #9bbcff !important;
+}
+
+/* HOVER */
+#layout-menu .menu-item:hover > .menu-link {
+    background-color: rgba(37, 99, 235, 0.25) !important;
+    color: #ffffff !important;
+}
+
+/* ACTIVE */
+#layout-menu .menu-item.active > .menu-link {
+    background-color: rgba(37, 99, 235, 0.35) !important;
+    color: #ffffff !important;
+}
